@@ -5,5 +5,5 @@ FROM (
     SELECT NUM
     FROM MYNUMBERS 
     GROUP BY NUM
-    HAVING COUNT(*)=1
+    HAVING COUNT(num)=1
 ) AS T;
