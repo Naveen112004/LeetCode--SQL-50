@@ -1,0 +1,10 @@
+# Write your MySQL query statement below
+SELECT S.employee_id,
+S.name,
+COUNT(*) AS reports_count,
+ROUND(AVG(E.AGE)) AS average_age
+FROM EMPLOYEES AS E
+INNER JOIN EMPLOYEES AS S
+ON E.REPORTS_TO = S.EMPLOYEE_ID
+GROUP BY S.EMPLOYEE_ID,S.NAME
+ORDER BY S.EMPLOYEE_ID;
